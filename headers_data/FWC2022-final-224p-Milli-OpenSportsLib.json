@@ -1,0 +1,1148 @@
+{
+  "version": "2.0",
+  "date": "2026-08-03",
+  "task": "action_spotting",
+  "dataset_name": "FWC2022 Final Headers 224p Millisecond",
+  "description": "Header action-spotting annotations for the long 2022 FIFA World Cup men's final broadcast.",
+  "modalities": [
+    "video"
+  ],
+  "metadata": {},
+  "labels": {
+    "Actions": {
+      "type": "single_label",
+      "labels": [
+        "Kickoff",
+        "Header"
+      ]
+    }
+  },
+  "data": [
+    {
+      "id": "FWC2022-final",
+      "inputs": [
+        {
+          "type": "video",
+          "path": "M64-1.mp4",
+          "fps": 50.0,
+          "UTC_time_start": "2022-12-18 13:27:59.876000"
+        },
+        {
+          "type": "player_joints_h5",
+          "path": "128083/live_joints.h5",
+          "ball_path": "128083/live_ball.h5"
+        }
+      ],
+      "events": [
+        {
+          "head": "Actions",
+          "label": "Kickoff",
+          "position_ms": 5524981,
+          "timestamp_utc": "2022-12-18 15:00:04.857000"
+        },
+        {
+          "head": "Actions",
+          "label": "Kickoff",
+          "position_ms": 9579977,
+          "timestamp_utc": "2022-12-18 16:07:39.853000"
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5668100,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5708305,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5717072,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5753967,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5796026,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5797498,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 5947455,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6038694,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6044286,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6192065,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6193300,
+          "metadata": {}
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6195372,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6197185,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6198140,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6230221,
+          "metadata": {
+            "note": "Ball to shoulder?"
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6282953,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6393370,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6537283,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6666674,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 6961914,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7097821,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7133440,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7135583,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7225240,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7266878,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7304903,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7350476,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7351922,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7353320,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7354743,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7356107,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7387188,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7466942,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7504685,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7520131,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7826303,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7899240,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 7906940,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8110940,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8112624,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8112661,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8215586,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8216740,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8306800,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8389984,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8503160,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8560366,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 8595020,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9605871,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9717680,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9719395,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9778227,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9853380,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9855056,
+          "metadata": {}
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9857723,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 9911480,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10045868,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10095994,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10239840,
+          "metadata": {}
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10373462,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10416360,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10452147,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10454001,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10502040,
+          "metadata": {
+            "note": "Uncertain if there is contact between ball and head"
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10503343,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10506897,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10596045,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10677426,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10730907,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10764360,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10802945,
+          "metadata": {
+            "note": "Uncertain, camera angle from behind"
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10804040,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10805640,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10806602,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10825070,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10826920,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10914240,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10964872,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 10966960,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 11069647,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 11141680,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 11333000,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 11511180,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 11716301,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 11735981,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 11885684,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 11889645,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 11924148,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12058772,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12059880,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12061078,
+          "metadata": {}
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12118488,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12120743,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12247380,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12265245,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12267362,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12268294,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12334706,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12370197,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12416680,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12657651,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12660071,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12729800,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12793580,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 12795307,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13118903,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13132162,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13133859,
+          "metadata": {}
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13136157,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13258265,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13321887,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13322943,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13375840,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13522635,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13523583,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13525497,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13567120,
+          "metadata": {}
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13575340,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13692671,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13699208,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13722640,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13729316,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13731425,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13886306,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13946754,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 13972316,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 14273402,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 14365960,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 14559540,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 14568117,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 14584001,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 14586686,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 14764466,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 14775478,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 14841723,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 15052384,
+          "metadata": {}
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 15231667,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 15262912,
+          "metadata": {
+            "note": ""
+          }
+        },
+        {
+          "head": "Actions",
+          "label": "Header",
+          "position_ms": 15284669,
+          "metadata": {}
+        }
+      ]
+    }
+  ]
+}
